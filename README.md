@@ -1,6 +1,6 @@
 # Codeyzer Screen — macOS releases
 
-[**screen.codeyzer.com**](https://screen.codeyzer.com) · Turn your Android tablet into a low-latency extra display for your Mac.
+[**screen.codeyzer.com**](https://screen.codeyzer.com) · Turn your Android tablet or phone into a low-latency extra display for your Mac.
 
 This repository hosts the release binaries of the **macOS app** (the source code is private). Every version is listed with its release notes on the [Releases](../../releases) page.
 
@@ -14,7 +14,7 @@ This repository hosts the release binaries of the **macOS app** (the source code
 
 ## Install
 
-Open the DMG and drag **Codeyzer Screen** into the Applications folder. Connect the tablet to the Mac with a USB cable; AOA activates automatically.
+Open the DMG and drag **Codeyzer Screen** into the Applications folder. Connect the device to the Mac with a USB cable; AOA activates automatically.
 
 **Support:** support@codeyzer.com · **Privacy:** https://screen.codeyzer.com/privacy
 
@@ -22,7 +22,7 @@ Open the DMG and drag **Codeyzer Screen** into the Applications folder. Connect 
 
 # Codeyzer Screen — macOS Sürümleri
 
-[**screen.codeyzer.com**](https://screen.codeyzer.com) · Android tabletinizi düşük gecikmeyle Mac'inizin ek ekranı yapın.
+[**screen.codeyzer.com**](https://screen.codeyzer.com) · Android tabletinizi ya da telefonunuzu düşük gecikmeyle Mac'inizin ek ekranı yapın.
 
 Bu depo **macOS uygulamasının** yayın binary'lerini barındırır (kaynak kod özeldir). Her sürüm [Releases](../../releases) sayfasında sürüm notlarıyla listelenir.
 
@@ -36,6 +36,6 @@ Bu depo **macOS uygulamasının** yayın binary'lerini barındırır (kaynak kod
 
 ## Kurulum
 
-DMG'yi aç, **Codeyzer Screen**'i Applications klasörüne sürükle. Tableti Mac'e USB ile bağla; AOA otomatik aktive olur.
+DMG'yi aç, **Codeyzer Screen**'i Applications klasörüne sürükle. Cihazı Mac'e USB ile bağla; AOA otomatik aktive olur.
 
 **Destek:** support@codeyzer.com · **Gizlilik:** https://screen.codeyzer.com/privacy
